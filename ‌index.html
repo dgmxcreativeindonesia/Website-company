@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DGMX Creative Indonesia | DGMX CREATIVE</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif'],
+                    },
+                    colors: {
+                        dgmx: {
+                            dark: '#111111',
+                            light: '#f8f9fa',
+                            accent: '#d4af37', // Gold/Amber accent
+                            gray: '#4b5563'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .hero-pattern {
+            background-color: #111111;
+            background-image: linear-gradient(rgba(17, 17, 17, 0.8), rgba(17, 17, 17, 0.9)), url('https://images.unsplash.com/photo-1540039155732-68421c713dcb?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+        .merch-item {
+            transition: all 0.3s ease;
+        }
+        .merch-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body class="font-sans text-gray-800 bg-dgmx-light antialiased selection:bg-dgmx-accent selection:text-white">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-white/90 backdrop-blur-md shadow-sm transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="#" class="text-2xl font-bold tracking-tighter text-dgmx-dark">DGMX <span class="font-light text-gray-500">CREATIVE</span></a>
+                </div>
+                
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex space-x-8 items-center">
+                    <a href="#about" class="text-sm font-medium text-gray-600 hover:text-dgmx-accent transition-colors">Tentang Kami</a>
+                    <a href="#services" class="text-sm font-medium text-gray-600 hover:text-dgmx-accent transition-colors">Layanan</a>
+                    <a href="#merchandise" class="text-sm font-medium text-gray-600 hover:text-dgmx-accent transition-colors">Merchandise</a>
+                    <a href="#portfolio" class="text-sm font-medium text-gray-600 hover:text-dgmx-accent transition-colors">Portofolio</a>
+                    <a href="#contact" class="bg-dgmx-dark text-white px-5 py-2.5 rounded-full text-sm font-semibold hover:bg-dgmx-accent transition-colors">Hubungi Kami</a>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-gray-600 hover:text-dgmx-dark focus:outline-none p-2">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Panel -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100 absolute w-full">
+            <div class="px-4 pt-2 pb-6 space-y-1 shadow-lg">
+                <a href="#about" class="block px-3 py-3 text-base font-medium text-gray-800 hover:bg-gray-50 rounded-md">Tentang Kami</a>
+                <a href="#services" class="block px-3 py-3 text-base font-medium text-gray-800 hover:bg-gray-50 rounded-md">Layanan</a>
+                <a href="#merchandise" class="block px-3 py-3 text-base font-medium text-gray-800 hover:bg-gray-50 rounded-md">Merchandise</a>
+                <a href="#portfolio" class="block px-3 py-3 text-base font-medium text-gray-800 hover:bg-gray-50 rounded-md">Portofolio</a>
+                <a href="#contact" class="block mt-4 text-center bg-dgmx-dark text-white px-5 py-3 rounded-md text-base font-medium hover:bg-gray-800">Hubungi Kami</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-pattern min-h-screen flex items-center justify-center pt-20">
+        <div class="text-center px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto">
+            <span class="inline-block py-1 px-3 rounded-full bg-dgmx-accent/20 text-dgmx-accent border border-dgmx-accent/30 text-sm font-semibold tracking-wider mb-6 backdrop-blur-sm">
+                DGMX CREATIVE
+            </span>
+            <h1 class="text-4xl sm:text-5xl md:text-7xl font-extrabold text-white tracking-tight mb-6 leading-tight">
+                Welcome to <br class="hidden sm:block"/> <span class="text-transparent bg-clip-text bg-gradient-to-r from-dgmx-accent to-yellow-200">Digimax Creative</span> Indonesia
+            </h1>
+            <p class="mt-4 text-lg sm:text-xl md:text-2xl text-gray-300 max-w-3xl mx-auto font-light mb-10">
+                One Stop Creative & Logistic Solutions | Event Organizer & Procurement
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center items-center space-y-4 sm:space-y-0 sm:space-x-6">
+                <a href="#services" class="w-full sm:w-auto bg-dgmx-accent hover:bg-yellow-500 text-dgmx-dark font-bold px-8 py-4 rounded-full transition-all transform hover:scale-105 shadow-lg">
+                    Jelajahi Layanan
+                </a>
+                <a href="#contact" class="w-full sm:w-auto bg-transparent border-2 border-white text-white hover:bg-white hover:text-dgmx-dark font-bold px-8 py-4 rounded-full transition-all">
+                    #LETSGROW
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="py-24 bg-white relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                <div class="relative">
+                    <div class="absolute -top-4 -left-4 w-24 h-24 bg-dgmx-accent/20 rounded-full blur-2xl"></div>
+                    <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Tim DGMX Creative" class="rounded-2xl shadow-2xl relative z-10 w-full object-cover h-[500px]">
+                    <div class="absolute -bottom-6 -right-6 bg-dgmx-dark text-white p-6 rounded-xl shadow-xl z-20 hidden md:block">
+                        <p class="text-4xl font-bold text-dgmx-accent mb-1">10+</p>
+                        <p class="text-sm font-medium">Tahun Pengalaman</p>
+                    </div>
+                </div>
+                
+                <div>
+                    <h2 class="text-sm font-bold text-dgmx-accent uppercase tracking-widest mb-2">About Us</h2>
+                    <h3 class="text-3xl sm:text-4xl font-bold text-dgmx-dark mb-6 leading-tight">Mitra Strategis untuk Eksekusi Gemilang</h3>
+                    
+                    <div class="space-y-6 text-gray-600 text-lg leading-relaxed">
+                        <p>
+                            <strong>PT Digimax Creative Indonesia</strong> adalah mitra strategis yang menghadirkan solusi terintegrasi untuk kebutuhan bisnis dan lifestyle Anda. Kami bergerak dinamis sebagai Event Organizer (EO) serba bisa yang siap mengeksekusi berbagai skala acara, mulai dari Konser Musik, Event Olahraga, Corporate Gathering, hingga MICE.
+                        </p>
+                        <p>
+                            Tak berhenti di situ, kami melengkapi layanan kami dengan Jasa Pengadaan (Procurement) yang terpercaya. Dengan pendekatan satu pintu (one-stop solution), kami menjamin setiap proyek—baik kreatif maupun operasional—berjalan efektif, efisien, dan berdampak.
+                        </p>
+                    </div>
+
+                    <!-- Legality Quick Info -->
+                    <div class="mt-10 p-6 bg-gray-50 border border-gray-100 rounded-xl flex items-start space-x-4">
+                        <div class="bg-blue-100 text-blue-600 p-3 rounded-lg mt-1">
+                            <i class="fas fa-file-signature text-xl"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-900 mb-1">Legalitas Perusahaan Terjamin</h4>
+                            <p class="text-sm text-gray-500 mb-2">Terdaftar secara resmi sebagai entitas bisnis profesional sejak 2012.</p>
+                            <p class="text-xs font-mono bg-gray-200 px-2 py-1 rounded inline-block text-gray-700">NPWP: 61.763.957.0-429.000</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-24 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-sm font-bold text-dgmx-accent uppercase tracking-widest mb-2">Event Organizer</h2>
+                <h3 class="text-3xl md:text-4xl font-bold text-dgmx-dark mb-4">Layanan Utama Kami</h3>
+                <p class="text-gray-600 text-lg">
+                    Kami ahli dalam mengelola segala jenis kegiatan, mulai dari perumusan konsep kreatif hingga eksekusi akhir di lapangan dengan sistem yang jelas dan logistik rapi.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Service 1 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-xl transition-shadow border border-gray-100 group">
+                    <div class="w-16 h-16 bg-pink-100 text-pink-600 rounded-2xl flex items-center justify-center text-2xl mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fas fa-music"></i>
+                    </div>
+                    <h4 class="text-2xl font-bold text-gray-900 mb-4">Festival (Musik, Kuliner & Seni)</h4>
+                    <p class="text-gray-600 leading-relaxed">
+                        Merancang dan mengeksekusi perayaan berskala masif yang meriah, interaktif, dan aman. Berfokus pada manajemen keramaian (crowd control) dan tata panggung untuk pengalaman tak terlupakan.
+                    </p>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-xl transition-shadow border border-gray-100 group">
+                    <div class="w-16 h-16 bg-blue-100 text-blue-600 rounded-2xl flex items-center justify-center text-2xl mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fas fa-running"></i>
+                    </div>
+                    <h4 class="text-2xl font-bold text-gray-900 mb-4">Olahraga (Sports Event)</h4>
+                    <p class="text-gray-600 leading-relaxed">
+                        Mengelola kompetisi dan ajang olahraga penuh adrenalin. Layanan mencakup registrasi, perlengkapan teknis, hingga manajemen keamanan berlapis untuk kelancaran acara.
+                    </p>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-xl transition-shadow border border-gray-100 group">
+                    <div class="w-16 h-16 bg-purple-100 text-purple-600 rounded-2xl flex items-center justify-center text-2xl mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h4 class="text-2xl font-bold text-gray-900 mb-4">M.I.C.E</h4>
+                    <p class="text-gray-600 leading-relaxed">
+                        Solusi komprehensif untuk agenda profesional, korporasi, dan pemerintahan. Memastikan pertemuan strategis, konferensi, hingga pameran tereksekusi secara terstruktur dan elegan.
+                    </p>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-xl transition-shadow border border-gray-100 group">
+                    <div class="w-16 h-16 bg-green-100 text-green-600 rounded-2xl flex items-center justify-center text-2xl mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h4 class="text-2xl font-bold text-gray-900 mb-4">Gathering (Corporate & Community)</h4>
+                    <p class="text-gray-600 leading-relaxed">
+                        Menciptakan momen kebersamaan yang hangat dan interaktif. Dirancang khusus untuk mempererat ikatan tim (team building), perayaan pencapaian, maupun apresiasi.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Merchandise & Catalogue Section -->
+    <section id="merchandise" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row gap-12 items-start mb-16">
+                <div class="lg:w-1/3">
+                    <h2 class="text-sm font-bold text-dgmx-accent uppercase tracking-widest mb-2">Procurement</h2>
+                    <h3 class="text-3xl md:text-4xl font-bold text-dgmx-dark mb-4 leading-tight">Katalog Merchandise</h3>
+                    <p class="text-gray-600 mb-6">
+                        Layanan pengadaan komprehensif untuk memperkuat identitas brand Anda. Kustomisasi menyeluruh mulai dari bahan premium hingga kesesuaian warna dengan brand guidelines.
+                    </p>
+                    <a href="#contact" class="inline-flex items-center font-semibold text-dgmx-accent hover:text-yellow-600 transition-colors">
+                        Konsultasi Gratis Sekarang <i class="fas fa-arrow-right ml-2"></i>
+                    </a>
+                </div>
+                <div class="lg:w-2/3 w-full bg-gray-50 rounded-2xl p-6 border border-gray-100">
+                    <!-- Catalogue Grid -->
+                    <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4">
+                        <!-- Generative list based on PDF -->
+                        <div class="bg-white p-4 rounded-xl text-center border border-gray-100 merch-item">
+                            <i class="fas fa-box-open text-gray-400 text-2xl mb-2"></i>
+                            <p class="text-sm font-semibold text-gray-700">Product Box</p>
+                        </div>
+                        <div class="bg-white p-4 rounded-xl text-center border border-gray-100 merch-item">
+                            <i class="fas fa-shoe-prints text-gray-400 text-2xl mb-2"></i>
+                            <p class="text-sm font-semibold text-gray-700">Shoes Box</p>
+                        </div>
+                        <div class="bg-white p-4 rounded-xl text-center border border-gray-100 merch-item">
+                            <i class="fas fa-hamburger text-gray-400 text-2xl mb-2"></i>
+                            <p class="text-sm font-semibold text-gray-700">Snack/Lunch Box</p>
+                        </div>
+                        <div class="bg-white p-4 rounded-xl text-center border border-gray-100 merch-item">
+                            <i class="fas fa-gift text-gray-400 text-2xl mb-2"></i>
+                            <p class="text-sm font-semibold text-gray-700">Gift Box</p>
+                        </div>
+                        <div class="bg-white p-4 rounded-xl text-center border border-gray-100 merch-item">
+                            <i class="fas fa-flag text-gray-400 text-2xl mb-2"></i>
+                            <p class="text-sm font-semibold text-gray-700">Banner / Roll</p>
+                        </div>
+                        <div class="bg-white p-4 rounded-xl text-center border border-gray-100 merch-item">
+                            <i class="fas fa-umbrella text-gray-400 text-2xl mb-2"></i>
+                            <p class="text-sm font-semibold text-gray-700">Umbrella</p>
+                        </div>
+                        <div class="bg-white p-4 rounded-xl text-center border border-gray-100 merch-item">
+                            <i class="fas fa-id-badge text-gray-400 text-2xl mb-2"></i>
+                            <p class="text-sm font-semibold text-gray-700">ID Card / Lanyard</p>
+                        </div>
+                        <div class="bg-white p-4 rounded-xl text-center border border-gray-100 merch-item">
+                            <i class="fas fa-shopping-bag text-gray-400 text-2xl mb-2"></i>
+                            <p class="text-sm font-semibold text-gray-700">Goodie/Tote Bag</p>
+                        </div>
+                        <div class="bg-white p-4 rounded-xl text-center border border-gray-100 merch-item">
+                            <i class="fas fa-book text-gray-400 text-2xl mb-2"></i>
+                            <p class="text-sm font-semibold text-gray-700">Notebook</p>
+                        </div>
+                        <div class="bg-white p-4 rounded-xl text-center border border-gray-100 merch-item">
+                            <i class="fas fa-calendar-alt text-gray-400 text-2xl mb-2"></i>
+                            <p class="text-sm font-semibold text-gray-700">Calendar</p>
+                        </div>
+                        <div class="bg-white p-4 rounded-xl text-center border border-gray-100 merch-item">
+                            <i class="fas fa-coffee text-gray-400 text-2xl mb-2"></i>
+                            <p class="text-sm font-semibold text-gray-700">Tumbler</p>
+                        </div>
+                        <div class="bg-white p-4 rounded-xl text-center border border-gray-100 merch-item">
+                            <i class="fas fa-tshirt text-gray-400 text-2xl mb-2"></i>
+                            <p class="text-sm font-semibold text-gray-700">T-Shirt / Hoodie</p>
+                        </div>
+                    </div>
+                    <div class="mt-6 text-center">
+                        <p class="text-xs text-gray-400 italic">* Dan masih banyak produk kustom lainnya seperti Backpack, Pouch Bag, Cap, Socks, Envelopes, Invoice Book, Brand Pin, dll.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio & Clients Section -->
+    <section id="portfolio" class="py-24 bg-gray-50 border-t border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-dgmx-dark mb-4">Our Portfolio & Clients</h2>
+                <p class="text-gray-600 text-lg">Kepercayaan yang telah dibangun dengan berbagai institusi ternama.</p>
+            </div>
+            
+            <div class="flex flex-wrap justify-center items-center gap-12 opacity-70 grayscale hover:grayscale-0 transition-all duration-500">
+                <!-- Placeholder for Client Logos -->
+                <div class="flex flex-col items-center">
+                    <div class="w-32 h-16 bg-blue-900 rounded flex items-center justify-center text-white font-bold text-xl mb-2">
+                        BANK BJB
+                    </div>
+                </div>
+                <div class="flex flex-col items-center">
+                    <div class="w-32 h-16 bg-red-600 rounded flex items-center justify-center text-white font-bold text-2xl mb-2">
+                        UPI
+                    </div>
+                </div>
+                <div class="flex flex-col items-center">
+                    <div class="w-32 h-16 border-2 border-gray-400 rounded flex items-center justify-center text-gray-600 font-bold text-lg mb-2">
+                        Corporate
+                    </div>
+                </div>
+                <div class="flex flex-col items-center">
+                    <div class="w-32 h-16 border-2 border-gray-400 rounded flex items-center justify-center text-gray-600 font-bold text-lg mb-2">
+                        Government
+                    </div>
+                </div>
+            </div>
+
+            <!-- Portfolio Image Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mt-16">
+                <img src="https://images.unsplash.com/photo-1540039155732-68421c713dcb?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Konser Musik" class="rounded-xl w-full h-64 object-cover hover:opacity-90 transition-opacity cursor-pointer">
+                <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Corporate Gathering" class="rounded-xl w-full h-64 object-cover hover:opacity-90 transition-opacity cursor-pointer">
+                <img src="https://images.unsplash.com/photo-1551818255-e6e10975bc17?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Sosialisasi Acara" class="rounded-xl w-full h-64 object-cover hover:opacity-90 transition-opacity cursor-pointer">
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer / Contact Section -->
+    <footer id="contact" class="bg-dgmx-dark text-white pt-20 pb-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+                <!-- Brand Info -->
+                <div class="lg:col-span-2">
+                    <a href="#" class="text-3xl font-bold tracking-tighter text-white block mb-6">DGMX <span class="font-light text-gray-400">CREATIVE</span></a>
+                    <p class="text-gray-400 leading-relaxed mb-6 max-w-md">
+                        One Stop Creative & Logistic Solutions. Kami siap menjadi bagian dari kesuksesan event dan kebutuhan pengadaan (procurement) perusahaan Anda.
+                    </p>
+                    <h4 class="text-2xl font-bold text-dgmx-accent mb-2">#LETSGROW</h4>
+                    <p class="text-white font-medium italic">Mari Bertumbuh Bersama</p>
+                </div>
+
+                <!-- Contact Info -->
+                <div>
+                    <h4 class="text-lg font-bold mb-6 border-b border-gray-700 pb-2 inline-block">Contact Us</h4>
+                    <ul class="space-y-4 text-gray-300">
+                        <li class="flex items-start">
+                            <i class="fas fa-phone-alt mt-1.5 mr-3 text-dgmx-accent"></i>
+                            <div>
+                                <span class="block text-xs text-gray-500 uppercase tracking-wider mb-1">Telepon / WhatsApp</span>
+                                <a href="tel:+6285861111119" class="hover:text-white transition-colors text-lg">+62 858 6111 1119</a>
+                            </div>
+                        </li>
+                        <li class="flex items-start mt-6">
+                            <i class="fas fa-envelope mt-1.5 mr-3 text-dgmx-accent"></i>
+                            <div>
+                                <span class="block text-xs text-gray-500 uppercase tracking-wider mb-1">E-mail</span>
+                                <a href="mailto:digimaxcreativeindonesia@gmail.com" class="hover:text-white transition-colors break-all">digimaxcreativeindonesia@gmail.com</a>
+                            </div>
+                        </li>
+                        <li class="flex items-start mt-6">
+                            <i class="fab fa-instagram text-xl mt-1 mr-3 text-dgmx-accent"></i>
+                            <div>
+                                <span class="block text-xs text-gray-500 uppercase tracking-wider mb-1">Instagram</span>
+                                <a href="https://instagram.com/dgmxcreative" target="_blank" class="hover:text-white transition-colors">@dgmxcreative</a>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Address -->
+                <div>
+                    <h4 class="text-lg font-bold mb-6 border-b border-gray-700 pb-2 inline-block">Head Office</h4>
+                    <div class="flex items-start text-gray-300">
+                        <i class="fas fa-map-marker-alt mt-1 mr-3 text-dgmx-accent"></i>
+                        <address class="not-italic leading-relaxed">
+                            <strong>PT. Digimax Creative Indonesia</strong><br>
+                            ONSITE Jalan Burangrang No. 3 lt 2 <br>
+                            burangrang, lengkong<br>
+                            Kota Bandung, Jawa Barat 40263
+                        </address>
+                    </div>
+                    <!-- Placeholder QR Code area -->
+                    <div class="mt-6 p-4 bg-white/10 rounded-xl inline-block backdrop-blur-sm border border-white/10">
+                        <div class="w-24 h-24 bg-white rounded flex items-center justify-center">
+                            <i class="fas fa-qrcode text-5xl text-dgmx-dark"></i>
+                        </div>
+                        <p class="text-xs text-center mt-2 text-gray-400">Scan to Connect</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Copyright -->
+            <div class="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center text-sm text-gray-500">
+                <p>&copy; 2026 PT Digimax Creative Indonesia. All rights reserved.</p>
+                <div class="mt-4 md:mt-0 space-x-4">
+                    <a href="#" class="hover:text-white transition-colors">Privacy Policy</a>
+                    <a href="#" class="hover:text-white transition-colors">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript for Interactions -->
+    <script>
+        // Mobile menu toggle
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu when clicking a link
+        const mobileLinks = menu.querySelectorAll('a');
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                menu.classList.add('hidden');
+            });
+        });
+
+        // Navbar blur on scroll
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 20) {
+                navbar.classList.add('shadow-md');
+                navbar.classList.remove('shadow-sm');
+            } else {
+                navbar.classList.remove('shadow-md');
+                navbar.classList.add('shadow-sm');
+            }
+        });
+    </script>
+</body>
+</html>
